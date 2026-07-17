@@ -2,6 +2,12 @@
 
 > 4-layer mixed-signal wearable PCB designed for real-time health monitoring, location tracking, environmental sensing, and wireless connectivity.
 
+<img width="603" height="317" alt="image" src="https://github.com/user-attachments/assets/119199dc-0917-4c2e-93ad-ac3e0afc6c25" />
+<img width="568" height="275" alt="image" src="https://github.com/user-attachments/assets/80168d9c-e72f-427c-8b1d-37b900751007" />
+<img width="542" height="281" alt="image" src="https://github.com/user-attachments/assets/d196bc0e-d42e-4676-b341-c59cc2a6c018" />
+<img width="537" height="269" alt="image" src="https://github.com/user-attachments/assets/d07b835c-899e-4831-907a-9a860454987a" />
+<img width="537" height="274" alt="image" src="https://github.com/user-attachments/assets/9e964c54-a8c4-489d-a758-35ef8a5d5609" />
+
 
 ---
 
